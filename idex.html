@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weekly Report Preview</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Демонстраційна preview-версія</p>
+          <h1>Щотижневий аналітичний звіт ринку короткострокової оренди</h1>
+          <p class="hero-copy">
+            Тимчасовий dashboard для швидкого перегляду структури звіту, даних і проблемних місць перед
+            розробкою фінального frontend.
+          </p>
+        </div>
+        <div class="period-card">
+          <span>Поточний період</span>
+          <strong id="current-period">Завантаження...</strong>
+          <span>Попередній період</span>
+          <strong id="previous-period">Завантаження...</strong>
+        </div>
+      </header>
+
+      <div id="load-alert" class="alert hidden">
+        Не вдалося автоматично прочитати JSON через обмеження браузера для file://. Виберіть файл
+        weekly_report_20260409_132553.json вручну:
+        <input id="json-file-input" type="file" accept=".json,application/json" />
+      </div>
+
+      <main>
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">Швидкий огляд</p>
+            <h2>Summary cards</h2>
+          </div>
+          <div id="summary-cards" class="summary-grid"></div>
+        </section>
+
+        <section class="section grid-two">
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Загальна статистика</h2>
+              <p>Кількість об'єктів у поточному 7-денному періоді.</p>
+            </div>
+            <div id="source-count-chart" class="chart"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Об'єкти по джерелах</h2>
+              <p>Порівняння загальної кількості та нових записів.</p>
+            </div>
+            <div id="source-count-table"></div>
+          </article>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">UAH</p>
+            <h2>Ціни</h2>
+            <p>Всі ціни показані у гривні. OLX, Booking і Airbnb не змішуються в цінових агрегаціях.</p>
+          </div>
+          <div class="grid-two">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Середня ціна</h3>
+                <p>AVG по кожному джерелу.</p>
+              </div>
+              <div id="avg-price-chart" class="chart"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Медіанна ціна</h3>
+                <p>percentile_cont(0.5), стійкіше до викидів.</p>
+              </div>
+              <div id="median-price-chart" class="chart"></div>
+            </article>
+          </div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Деталізація цін</h3>
+              <p>Середня, медіанна, мінімальна, максимальна ціна та якість цінових даних.</p>
+            </div>
+            <div id="price-table"></div>
+          </article>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">Частотність</p>
+            <h2>Популярні характеристики</h2>
+            <p>Показує, які параметри найчастіше зустрічаються у поточному зрізі.</p>
+          </div>
+          <div id="characteristics-grid" class="characteristics-grid"></div>
+        </section>
+
+        <section class="section grid-two">
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Популярні сервіси</h2>
+              <p>TOP 10 amenities сформовано на основі Booking + Airbnb після нормалізації назв.</p>
+            </div>
+            <div id="amenities-chart" class="chart horizontal"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Таблиця сервісів</h2>
+              <p>Кількість означає, у скількох об'єктах сервіс присутній.</p>
+            </div>
+            <div id="amenities-table"></div>
+          </article>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">TOP 3</p>
+            <h2>Локації</h2>
+            <p>Для кожного джерела показано найчастіші міста/локації та середню ціну.</p>
+          </div>
+          <div id="locations-grid" class="locations-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">Порівняння періодів</p>
+            <h2>Динаміка</h2>
+            <p>Блок уже передбачає майбутні delta cards. У першому звіті він показує baseline-стан.</p>
+          </div>
+          <div id="trends-block" class="trends-grid"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <p class="eyebrow">Якість + кількість</p>
+            <h2>ТОП об'єкти</h2>
+            <p>Booking/Airbnb сортуються за rating та reviews_count, OLX за скором promoted + новизна + ціна.</p>
+          </div>
+          <div id="top-objects" class="top-objects"></div>
+        </section>
+
+        <section class="section">
+          <article class="panel conclusion-panel">
+            <div class="panel-header">
+              <h2>Коментарі / висновки</h2>
+              <p>Цей блок не вигадує аналітику, а підсвічує технічні та продуктові факти з даних.</p>
+            </div>
+            <div id="conclusions"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

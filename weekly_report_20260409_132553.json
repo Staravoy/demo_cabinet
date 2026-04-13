@@ -1,0 +1,465 @@
+{
+  "report_type": "weekly_market_report",
+  "generated_at": "2026-04-09T13:25:53.620101",
+  "baseline_mode": true,
+  "period": {
+    "current": {
+      "start": "2026-04-02T13:25:53.268826",
+      "end": "2026-04-09T13:25:53.268826"
+    },
+    "previous": {
+      "start": "2026-03-26T13:25:53.268826",
+      "end": "2026-04-02T13:25:53.268826"
+    }
+  },
+  "summary": {
+    "olx": {
+      "total_listings": 51,
+      "new_listings": 51
+    },
+    "booking": {
+      "total_listings": 103,
+      "new_listings": 103
+    },
+    "airbnb": {
+      "total_listings": 190,
+      "new_listings": 190
+    }
+  },
+  "prices": {
+    "olx": {
+      "avg_price_uah": 4248.019607843137,
+      "median_price_uah": 4000.0,
+      "min_price_uah": 350.0,
+      "max_price_uah": 14000.0,
+      "missing_price_count": 0,
+      "unsupported_currency_count": 0
+    },
+    "booking": {
+      "avg_price_uah": 2415.6960784313724,
+      "median_price_uah": 2142.0,
+      "min_price_uah": 440.0,
+      "max_price_uah": 8500.0,
+      "missing_price_count": 1,
+      "unsupported_currency_count": 0
+    },
+    "airbnb": {
+      "avg_price_uah": 4872.153846153846,
+      "median_price_uah": 2825.0,
+      "min_price_uah": 378.0,
+      "max_price_uah": 50969.0,
+      "missing_price_count": 21,
+      "unsupported_currency_count": 0
+    }
+  },
+  "popular_characteristics": {
+    "olx": {
+      "rooms": [
+        {
+          "value": "3.00",
+          "count": 12
+        },
+        {
+          "value": "2.00",
+          "count": 10
+        },
+        {
+          "value": "4.00",
+          "count": 10
+        },
+        {
+          "value": "5.00",
+          "count": 8
+        },
+        {
+          "value": "1.00",
+          "count": 5
+        }
+      ],
+      "house_type": [
+        {
+          "value": "Котедж",
+          "count": 26
+        },
+        {
+          "value": "Будинок",
+          "count": 23
+        },
+        {
+          "value": "Дача",
+          "count": 1
+        },
+        {
+          "value": "Таунхаус",
+          "count": 1
+        }
+      ],
+      "total_area_range": [
+        {
+          "value": "80+",
+          "count": 34
+        },
+        {
+          "value": "50-79",
+          "count": 9
+        },
+        {
+          "value": "35-49",
+          "count": 6
+        },
+        {
+          "value": "20-34",
+          "count": 2
+        }
+      ]
+    },
+    "booking": {
+      "bedrooms": [],
+      "bathrooms": [],
+      "guests": []
+    },
+    "airbnb": {
+      "bedrooms": [
+        {
+          "value": "1",
+          "count": 52
+        },
+        {
+          "value": "2",
+          "count": 38
+        },
+        {
+          "value": "3",
+          "count": 17
+        },
+        {
+          "value": "4",
+          "count": 5
+        },
+        {
+          "value": "5",
+          "count": 3
+        }
+      ],
+      "bathrooms": [
+        {
+          "value": "1.00",
+          "count": 33
+        },
+        {
+          "value": "1.50",
+          "count": 11
+        },
+        {
+          "value": "2.00",
+          "count": 11
+        },
+        {
+          "value": "2.50",
+          "count": 5
+        },
+        {
+          "value": "3.00",
+          "count": 4
+        }
+      ],
+      "max_guests": [
+        {
+          "value": "4",
+          "count": 57
+        },
+        {
+          "value": "6",
+          "count": 15
+        },
+        {
+          "value": "5",
+          "count": 10
+        },
+        {
+          "value": "8",
+          "count": 10
+        },
+        {
+          "value": "16",
+          "count": 9
+        }
+      ]
+    }
+  },
+  "popular_amenities": {
+    "top": [
+      {
+        "amenity": "безкоштовний wifi",
+        "count": 98
+      },
+      {
+        "amenity": "опалення",
+        "count": 92
+      },
+      {
+        "amenity": "автостоянка",
+        "count": 88
+      },
+      {
+        "amenity": "рушники",
+        "count": 87
+      },
+      {
+        "amenity": "туалетний папір",
+        "count": 87
+      },
+      {
+        "amenity": "безкоштовна парковка",
+        "count": 86
+      },
+      {
+        "amenity": "вішалка для одягу",
+        "count": 83
+      },
+      {
+        "amenity": "номери для некурців",
+        "count": 83
+      },
+      {
+        "amenity": "сімейні номери",
+        "count": 82
+      },
+      {
+        "amenity": "білизна",
+        "count": 76
+      }
+    ]
+  },
+  "locations": {
+    "olx": [
+      {
+        "city": "Київський",
+        "listings_count": 6,
+        "avg_price_uah": 4583.333333333333
+      },
+      {
+        "city": "Славське",
+        "listings_count": 6,
+        "avg_price_uah": 1808.3333333333333
+      },
+      {
+        "city": "Дарницький",
+        "listings_count": 4,
+        "avg_price_uah": 6500.0
+      }
+    ],
+    "booking": [
+      {
+        "city": "Івано-Франківськ",
+        "listings_count": 10,
+        "avg_price_uah": 1973.2
+      },
+      {
+        "city": "Дніпро",
+        "listings_count": 10,
+        "avg_price_uah": 2484.7
+      },
+      {
+        "city": "Луцьк",
+        "listings_count": 10,
+        "avg_price_uah": 2066.9
+      }
+    ],
+    "airbnb": [
+      {
+        "city": "Одеса",
+        "listings_count": 43,
+        "avg_price_uah": 3397.2368421052633
+      },
+      {
+        "city": "Чернігів",
+        "listings_count": 42,
+        "avg_price_uah": 4622.219512195122
+      },
+      {
+        "city": "Львів",
+        "listings_count": 30,
+        "avg_price_uah": 3488.6428571428573
+      }
+    ]
+  },
+  "trends": {
+    "olx": {
+      "price_change_pct": null,
+      "count_change_pct": null,
+      "status": "baseline",
+      "message": "Перший звіт, даних для порівняння з попереднім періодом ще немає"
+    },
+    "booking": {
+      "price_change_pct": null,
+      "count_change_pct": null,
+      "status": "baseline",
+      "message": "Перший звіт, даних для порівняння з попереднім періодом ще немає"
+    },
+    "airbnb": {
+      "price_change_pct": null,
+      "count_change_pct": null,
+      "status": "baseline",
+      "message": "Перший звіт, даних для порівняння з попереднім періодом ще немає"
+    }
+  },
+  "top_objects": {
+    "booking": [
+      {
+        "url": "https://www.booking.com/hotel/ua/accommodo192.uk.html",
+        "title": "ACCOMMODO192 (Апарт-готель)",
+        "city": "Дніпро",
+        "price": 5472.0,
+        "currency": "UAH",
+        "rating": 10.0,
+        "reviews_count": 179
+      },
+      {
+        "url": "https://www.booking.com/hotel/ua/luxury-apartments-love-story.uk.html",
+        "title": "Luxury apartments «Love Story» (Апартаменти)",
+        "city": "Івано-Франківськ",
+        "price": 5292.0,
+        "currency": "UAH",
+        "rating": 10.0,
+        "reviews_count": 42
+      },
+      {
+        "url": "https://www.booking.com/hotel/ua/white-loft-zhk-prestizh.uk.html",
+        "title": "White loft ЖК Престиж СВІТЛО ЦІЛОДОБОВО (Апартаменти)",
+        "city": "Тернопіль",
+        "price": 2294.0,
+        "currency": "UAH",
+        "rating": 10.0,
+        "reviews_count": 5
+      },
+      {
+        "url": "https://www.booking.com/hotel/ua/sdam-dve-komnaty-vozle-moria.uk.html",
+        "title": "Сдам две комнаты возле моря (Гостьовий будинок)",
+        "city": "Одеса",
+        "price": 2400.0,
+        "currency": "UAH",
+        "rating": 10.0,
+        "reviews_count": 2
+      },
+      {
+        "url": "https://www.booking.com/hotel/ua/villa-kmeller.uk.html",
+        "title": "Villa Kmeller (Гостьовий будинок)",
+        "city": "Львів",
+        "price": 2400.0,
+        "currency": "UAH",
+        "rating": 9.8,
+        "reviews_count": 655
+      }
+    ],
+    "airbnb": [
+      {
+        "listing_id": 52647264,
+        "url": "https://www.airbnb.com.ua/rooms/52647264?adults=4&search_mode=regular_search&check_in=2026-04-13&check_out=2026-04-18&children=0&infants=0&pets=0&source_impression_id=p3_1775669846_P32dQvGy_Eukobjf&previous_page_section_name=1000&federated_search_id=45490fb5-df42-4d38-8b75-b29e873c0f04",
+        "title": "Будинок поруч з Блакитним Озером",
+        "city": "Київ",
+        "price_per_night": 5010.2,
+        "currency": "UAH",
+        "rating": 5.0,
+        "reviews_count": 38
+      },
+      {
+        "listing_id": 469572,
+        "url": "https://www.airbnb.com.ua/rooms/469572?adults=4&search_mode=regular_search&category_tag=Tag%3A8678&check_in=2026-04-15&check_out=2026-04-20&children=0&infants=0&pets=0&photo_id=4231435&source_impression_id=p3_1775669913_P3y_lWlSxdw0RQPr&previous_page_section_name=1000&federated_search_id=ad566651-a9a7-4511-95fa-5cd3022253fa",
+        "title": "Велика кімната в квартирі.",
+        "city": "Київ",
+        "price_per_night": 3571.4,
+        "currency": "UAH",
+        "rating": 5.0,
+        "reviews_count": 37
+      },
+      {
+        "listing_id": 54017310,
+        "url": "https://www.airbnb.com.ua/rooms/54017310?adults=4&check_in=2026-04-11&check_out=2026-04-12&search_mode=regular_search&source_impression_id=p3_1775687802_P3Ysh416Xl7_EPl1&previous_page_section_name=1000&federated_search_id=08b446cf-5c87-4172-b955-a05088ff84c1",
+        "title": "Hatel Oster",
+        "city": "Чернігів",
+        "price_per_night": 4337.0,
+        "currency": "UAH",
+        "rating": 5.0,
+        "reviews_count": 32
+      },
+      {
+        "listing_id": 43823781,
+        "url": "https://www.airbnb.com.ua/rooms/43823781?adults=4&check_in=2026-04-11&check_out=2026-04-12&search_mode=regular_search&category_tag=Tag%3A8678&photo_id=1482485083&source_impression_id=p3_1775688024_P3OdaAL-Qc21740t&previous_page_section_name=1000&federated_search_id=c3c44d1b-e1d5-45a2-8e43-6ceb78a0722a",
+        "title": "Ви можете відпочити в селі Любітове",
+        "city": "Чернігів",
+        "price_per_night": 1386.0,
+        "currency": "UAH",
+        "rating": 5.0,
+        "reviews_count": 18
+      },
+      {
+        "listing_id": 37197926,
+        "url": "https://www.airbnb.com.ua/rooms/37197926?adults=4&check_in=2026-04-11&check_out=2026-04-12&search_mode=regular_search&category_tag=Tag%3A8678&photo_id=819758603&source_impression_id=p3_1775686149_P32PG6QIkhiBHFOK&previous_page_section_name=1000&federated_search_id=ea32078c-ce80-4edf-bcb8-6c5374630f2b",
+        "title": "Відпочиньте з природою в центрі Рівного",
+        "city": "Рівне",
+        "price_per_night": null,
+        "currency": null,
+        "rating": 5.0,
+        "reviews_count": 17
+      }
+    ],
+    "olx": [
+      {
+        "listing_id": "X7Ckk",
+        "title": "Оренда котеджів, будинку у Микуличині: 4 000 грн. - Будинки подобово, погодинно Микуличин",
+        "city": "Микуличин",
+        "url": "https://www.olx.ua/d/uk/obyavlenie/orenda-kotedzhv-budinku-u-mikulichin-IDX7Ckk.html?search_reason=search%7Cpromoted",
+        "price_uah": 4000.0,
+        "is_promoted": false,
+        "published_at": null,
+        "scraped_at": "2026-04-08T23:15:30.853711",
+        "score": 0.47469126234375003
+      },
+      {
+        "listing_id": "ZBm3Y",
+        "title": "Затишна садиба у Яремче: 4 000 грн. - Будинки подобово, погодинно Яремче",
+        "city": "Яремче",
+        "url": "https://www.olx.ua/d/uk/obyavlenie/zatishna-sadiba-u-yaremche-IDZBm3Y.html?search_reason=search%7Corganic",
+        "price_uah": 4000.0,
+        "is_promoted": false,
+        "published_at": null,
+        "scraped_at": "2026-04-08T23:15:30.853711",
+        "score": 0.47469126234375003
+      },
+      {
+        "listing_id": "ZbmcK",
+        "title": "Будинок для відпочинку з чаном Луцьк | оренда будинка відпочинок Луцьк: 3 999 грн. - Будинки подобово, погодинно Луцьк",
+        "city": "Луцьк",
+        "url": "https://www.olx.ua/d/uk/obyavlenie/budinok-dlya-vdpochinku-z-chanom-lutsk-orenda-budinka-vdpochinok-lutsk-IDZbmcK.html?search_reason=search%7Cpromoted",
+        "price_uah": 3999.0,
+        "is_promoted": false,
+        "published_at": null,
+        "scraped_at": "2026-04-08T23:15:30.853711",
+        "score": 0.47464126234375004
+      },
+      {
+        "listing_id": "HgbnW",
+        "title": "Оренда будинку подобово, Ранчо, чан джакузі, камін, ліс, генератор: 3 800 грн. - Будинки подобово, погодинно Миколаївка",
+        "city": "Миколаївка",
+        "url": "https://www.olx.ua/d/uk/obyavlenie/orenda-budinku-podobovo-rancho-chan-dzhakuz-kamn-ls-generator-IDHgbnW.html?search_reason=search%7Corganic",
+        "price_uah": 3800.0,
+        "is_promoted": false,
+        "published_at": null,
+        "scraped_at": "2026-04-08T23:15:30.853711",
+        "score": 0.46469126234375
+      },
+      {
+        "listing_id": "107jQA",
+        "title": "Оренда будиночка з чаном для двох | ліс, 15 хв від Києва: 3 500 грн. - Будинки подобово, погодинно Київ",
+        "city": "Оболонський",
+        "url": "https://www.olx.ua/d/uk/obyavlenie/orenda-budinochka-z-chanom-dlya-dvoh-ls-15-hv-vd-kiva-ID107jQA.html?search_reason=search%7Corganic",
+        "price_uah": 3500.0,
+        "is_promoted": false,
+        "published_at": null,
+        "scraped_at": "2026-04-08T23:15:30.853711",
+        "score": 0.44969126234375
+      }
+    ]
+  }
+}
